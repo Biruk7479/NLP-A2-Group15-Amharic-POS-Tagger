@@ -1,0 +1,9 @@
+{
+  "alpha": 0.001,
+  "k": 1,
+  "unk": "fine",
+  "val_accuracy": 0.8478,
+  "tags": 31,
+  "vocab_known": 12282,
+  "unk_columns": 892
+}
