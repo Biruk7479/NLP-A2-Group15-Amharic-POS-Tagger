@@ -1,0 +1,4 @@
+system,accuracy,known_acc,unknown_acc,unknown_tokens,macro_f1,weighted_f1
+Most-frequent-tag baseline,0.816,0.8868,0.2741,2521,0.5793,0.8084
+Ablation: most-frequent-tag with the HMM's <UNK> classes (no transitions),0.8465,0.8936,0.6081,3600,0.5847,0.8422
+"HMM + Viterbi ({'alpha': 0.001, 'k': 1, 'unk': 'fine'})",0.8427,0.886,0.6236,3600,0.6162,0.8405

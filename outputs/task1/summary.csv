@@ -1,5 +1,0 @@
-subset,articles,sentences,tokens,word_types,tags
-overall,1065,8069,206719,32569,31
-train,852,6450,165172,28344,31
-val,106,771,19718,7015,29
-test,107,848,21829,7430,29
