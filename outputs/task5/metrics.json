@@ -1,0 +1,18 @@
+{
+  "test_tokens": 21829,
+  "test_sentences": 848,
+  "tags_in_test_gold": 29,
+  "hmm": {
+    "accuracy": 0.8426863346923817,
+    "macro_f1": 0.6161565791383224,
+    "weighted_f1": 0.8404539843891043,
+    "known_acc": 0.885950957265895,
+    "unknown_acc": 0.6236111111111111,
+    "unknown_tokens": 3600
+  },
+  "baseline": {
+    "accuracy": 0.8160245544917312,
+    "macro_f1": 0.5792591169704111,
+    "weighted_f1": 0.8084077365131733
+  }
+}

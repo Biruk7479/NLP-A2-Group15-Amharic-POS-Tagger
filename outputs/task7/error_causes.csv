@@ -1,5 +1,0 @@
-cause,errors,share_of_errors
-ambiguous known word (context-dependent tag),1826,0.5317
-unknown word (morphology / OOV),1355,0.3946
-known unambiguous word overruled by context (first-order / smoothing),219,0.0638
-rare gold tag (< 300 training tokens),34,0.0099
