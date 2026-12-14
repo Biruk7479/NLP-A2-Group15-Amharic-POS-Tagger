@@ -1,0 +1,13 @@
+{
+  "gold_column": "adjudicated",
+  "sentences": 20,
+  "tokens": 223,
+  "accuracy": 0.7219730941704036,
+  "macro_f1": 0.5298470242589052,
+  "unknown_tokens": 99,
+  "ext_name": "E3 second-order + affix UNK",
+  "ext_accuracy": 0.8116591928251121,
+  "ext_macro_f1": 0.6157623857623857,
+  "agreement": 0.9506726457399103,
+  "kappa": 0.9444192685911089
+}
