@@ -1,0 +1,10 @@
+{
+  "model": "E3 second-order + affix UNK",
+  "accuracy": 0.8724,
+  "macro_f1": 0.6533,
+  "weighted_f1": 0.8707,
+  "known_acc": 0.8916,
+  "unknown_acc": 0.775,
+  "unknown_rate": 0.1649,
+  "note": "single test run of the extension chosen on validation; run after the primary first-order test evaluation"
+}

@@ -1,0 +1,6 @@
+model,val_accuracy,val_macro_f1,alpha_A,alpha_B,vocab_min,max_suffix,prefix_chars,rare,val_weighted_f1,val_known_acc,val_unknown_acc,val_unknown_rate
+Most-frequent-tag baseline,0.8204,0.5923,,,,,,,,,,
+Submitted first-order HMM (Task 2 selection),0.8478,0.6043,,,,,,,,,,
+E3 second-order + affix UNK,0.8741,0.6482,,0.01,2.0,2.0,2.0,10.0,0.8733,0.8957,0.7677,0.1688
+E2 first-order + affix UNK + alpha_A/alpha_B,0.8721,0.6836,1.0,0.001,2.0,2.0,2.0,10.0,0.8718,0.8923,0.7728,0.1688
+E1 first-order + affix UNK,0.8716,0.6631,0.001,0.001,2.0,2.0,2.0,10.0,0.8712,0.8915,0.7734,0.1688
